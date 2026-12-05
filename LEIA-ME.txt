@@ -1,0 +1,30 @@
+CONSULTA DE ESCALA CCO — BB URBANO
+===================================
+
+Versão web estática, somente para consulta.
+
+ARQUIVOS
+- index.html: aplicativo completo; não depende de servidor ou banco de dados.
+
+COMO TESTAR
+1. Extraia o ZIP.
+2. Abra index.html no navegador.
+3. Pesquise pelo nome ou chapa de um colaborador.
+
+PUBLICAÇÃO NA VERCEL
+1. Acesse https://vercel.com/
+2. Crie um projeto e envie a pasta que contém index.html (ou conecte um repositório Git).
+3. A Vercel publica o site e fornece um endereço web.
+
+IMPORTANTE — PRIVACIDADE
+Esta versão é estática e contém os dados de consulta no próprio navegador.
+A pesquisa por chapa/nome é apenas um filtro de tela, NÃO é autenticação nem controle de acesso.
+Qualquer pessoa com o endereço do site e conhecimento técnico pode acessar os dados incluídos.
+Não publique em endereço aberto se os horários e dados dos colaboradores precisarem ser restritos.
+Para acesso individual protegido, será necessário adicionar autenticação e uma base de dados com permissões.
+
+FONTE E LIMITES
+Dados extraídos da aba "Escala Mensal" do arquivo Escala Mensal CCO.xlsm,
+com referência a dezembro de 2026. Os dias da semana são aplicados às datas
+do calendário de dezembro de 2026. Rendição foi vinculada apenas nos pares
+que apresentam a mesma cor de preenchimento individual na coluna do nome.
